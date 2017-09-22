@@ -1,3 +1,6 @@
+Welcome to our CSE 442 project!
+
+
 Minimum Viable Product (MVP)-
 A controllable character that moves on screen and can move from room to room with several enemies (potentially several instances of the same enemy) and a way to damage these enemies. The game will have a finite end, meaning the player will be able to complete a “run” of the game. A menu to pause, quit, or restart a “run” of the game will also be present. 
 Players will move in a series of top-down maps connected randomly by a procedural generator to find an exit to the overall level. On their way to the end, players will collect some resource to advance their character’s effectiveness (ie: equippable items and/or experience points). At the end room of the level, a boss enemy will challenge the player, testing a mix of the player’s skill and their character’s progression. 
