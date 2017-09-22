@@ -6,16 +6,17 @@ While the game will generally begin too difficult to complete on the first attem
 To make the game unique in its genre, each level has two versions of every room which create a pair of level themes. The player can move from one theme to the other in real time, and use this ability to fight enemies more effectively, solve puzzles, and navigate the maze of each procedurally-generated map.
 
 Add-On Features-
-Additional levels
+Additional levels-
 Develop additional levels to increase variety throughout the game. The difficulty of the game will progressively increase across the procedurally generated levels until the player completes the game. Levels will differ from one another by gradually introducing new gameplay mechanics/enemies/items/etc. Levels should also be distinct from one another with aesthetic differences (some combination of different backgrounds, artwork, enemy sprites, etc.).
 
-Survival Mode
+Survival Mode-
 Survival mode would be a new way to play the game indefinitely until the player loses. Unlike the default game mode which has a finite conclusion after beating 1-5 levels, the survival mode would continue as long as the player’s skill will allow. This would involve altering the level generation algorithm to accommodate this difference in gameplay style.
 
+Music Correspondence-
 Music Correspondence to specific enemy types/level scenarios
 Add music that will dynamically change depending the situation the player is in. Some in-game examples of events that may trigger a change in music include moving to a new level, beginning a boss fight, entering a certain area, etc.
 
-Story
+Story-
 The least essential feature to include would be a narrative in the game to provide context for the player’s actions. The narrative may be conveyed through the use of some combination of text and animated scenes.
 
 (*Music correspondence and story are less important stretch goals we would attempt to implement if time allowed after successfully completing additional levels and a survival mode).
