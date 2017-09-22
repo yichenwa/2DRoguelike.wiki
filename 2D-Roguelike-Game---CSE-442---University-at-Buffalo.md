@@ -26,9 +26,13 @@ The least essential feature to include would be a narrative in the game to provi
 
 User Stories
 MVP- “I am controlling my character and traversing through several rooms. I see enemy units and am able to fight back against them. After I defeat the enemies in a room, I can advance to the next. After getting through several rooms, I ultimately reach an exit and complete a run of the game” (Most clearly outlined in MVP above)
+
 Additional Levels- “After going through several rooms and fighting many enemies, I have completed the first world/level of the game and have advanced to another level.”
+
 Survival mode- “I am on an endless level with increasing difficulty and increasingly stronger waves of enemies. I am being timed” 
+
 Music Correspondence- “When I entered the final room, the music perceptively changed a little bit.”
+
 Story- “Cutscenes and/or non playable characters describe a story throughout the game”
 
 Team Roles
