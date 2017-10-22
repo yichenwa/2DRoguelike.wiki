@@ -15,4 +15,9 @@ Creating an additional enemy type will help to add variety to the game. This iss
 **Additional Information for Issue #59(adding sound effects)**
 Looking for someone to help add sound effects to the game. Specifically, when the player attacks, shoots, gets hit or successfully hits an enemy. The files you will be working on can all be located within the Assets>Combat>Script directory within our project.
 
-
+**Additional Information for Issue #61 (Design some new kinds of enemies)**
+This issue is for designing new kinds of enemies and a strong one to be the Big Boss for first level.
+I may need enemies' outlook and action under different conditions. That should be nice if someone can help me thinking about some interesting kinds of enemies for the game.
+One kind of new enemies is something like bats that can not be attacked in darkness but player can attack it after getting a specify prop (a flash light).
+Once we confirm a kind of enemy we can do some pixel art for it and maybe some coding to test whether it can act like we expecting.
+I also want to optimize existing enemies attack animation( add more keyframe to attack fluency, this is not urgency).
