@@ -4,8 +4,8 @@ To get started with this project, please make sure you have an updated version o
 **Additional Information for Issue #62 (Edit "spawnEnemies" method to have the option of spawning more difficult enemies)**
 To solve this issue you should only need to edit the BoardManager.cs script file. It can be found in:
 Assets > Map Generation > Scripts > BoardManager.cs
-You should do your development in the "mapLayout" branch.
-When making a pull request, merge the mapLayout branch into the develop branch tagging it with Issue #62 and assigning Chris Elman (ceelman) as the code reviewer.
+You should do your development on the "EnemyDifficulty" branch.
+When making a pull request, merge the EnemyDifficulty branch into the develop branch tagging it with Issue #62 and assigning Chris Elman (ceelman) as the code reviewer.
 
 The bulk of your work will be spent editing the spawnEnemies() method to spawn more difficult enemies based on some condition. I am envisioning the condition will be an argument the method takes that will either tell the method to spawn regular difficulty enemies or more difficult enemies. There is a switch statement in the method that instantiates different enemy configurations depending on the roomID. You will be adding a new (more difficult) option of enemy configurations for rooms that are supposed to be spawning enemies. To test your work, run the game in Unity a few times and see if the edits you made to the method create different enemy configurations within the same room.
 
