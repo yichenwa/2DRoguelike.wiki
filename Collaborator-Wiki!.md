@@ -21,3 +21,14 @@ I may need enemies' outlook and action under different conditions. That should b
 One kind of new enemies is something like bats that can not be attacked in darkness but player can attack it after getting a specify prop (a flash light).
 Once we confirm a kind of enemy we can do some pixel art for it and maybe some coding to test whether it can act like we expecting.
 I also want to optimize existing enemies attack animation( add more keyframe to attack fluency, this is not urgency).
+
+**Additional Information for Issue #66 (Develop new rooms for the room pool)**
+This issue is related to room design and basic collision with the obstacles therein.
+
+In the issue, I mention a utility called Tiled I have been using. You can download it here:
+http://www.mapeditor.org/
+
+I also reference Tiled2Unity, a **very** useful way to export .tmx files into Unity prefabs. It's here:
+http://www.seanba.com/tiled2unity
+
+There's an excellent doc on mapeditor.org that goes over all of the ways you can use Tiled to make rooms. Please feel free to contact me if you have any troubles.
